@@ -2,4 +2,4 @@
 
 
 def registration_confirmation(workshop):
-    return "Registration successful."
+    return "Registration confirmed! Your seat has been reserved."
