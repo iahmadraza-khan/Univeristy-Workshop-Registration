@@ -1,4 +1,4 @@
-# University Workshop Registration
+# University Workshop Registration CLI
 
 A small command-line starter for the Agile Software Development Methods Lab 2.
 The purpose is to practise issues, branches, reviews and merges using a runnable
