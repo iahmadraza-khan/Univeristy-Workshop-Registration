@@ -1,4 +1,8 @@
+ readme-branch-2
 # University of Haripur — Workshop Registration System
+
+# University Workshop Registration CLI
+ main
 
 A small command-line starter for the Agile Software Development Methods Lab 2.
 The purpose is to practise issues, branches, reviews and merges using a runnable
